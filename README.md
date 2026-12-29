@@ -1,79 +1,97 @@
+
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:000000,50:0d0d0d,100:001a00&height=220&section=header&text=ATHEX-BLACK-HAT&fontSize=90&fontColor=00ff41&animation=blinking&fontAlignY=45&desc=◈%20BLACK%20HAT%20%7C%20MALWARE%20DEV%20%7C%20GHOST%20IN%20THE%20MACHINE%20◈&descAlignY=68&descColor=39ff14&descSize=14&stroke=00ff41&strokeWidth=2" width="100%"/>
+<!-- INZIMAM — PROFESSIONAL HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:FFFEFA,50:F5F0E6,100:E8DDCA&height=220&section=header&text=INZIMAM&fontSize=90&fontColor=292720&animation=fadeIn&fontAlignY=42&desc=FOUNDER%20%26%20CEO%20%7C%20ATHEX%20IT%20HOUSE%20%26%20ATHEX%20TECHNOLOGIES&descAlignY=68&descColor=665B49&descSize=14&stroke=C8B99F&strokeWidth=2" width="100%"/>
 
 </div>
 
-<!-- GLITCH TYPING EFFECT -->
+<!-- PROFESSIONAL TYPING EFFECT -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&pause=800&color=00FF41&background=000000&center=true&vCenter=true&width=750&height=45&lines=%5BROOT%40ATHEX%5D+~%23+whoami;Black+Hat+Hacker+%F0%9F%92%80+%7C+Ghost+In+The+Machine;Malware+Dev+%F0%9F%A6%A0+%7C+RAT+Builder+%7C+Payload+Crafter;%5BWARNING%5D+Unauthorized+Access+Detected...;Dark+Web+Analyst+%F0%9F%95%B8%EF%B8%8F+%7C+.onion+Explorer;Exploit+Dev+%F0%9F%92%89+%7C+0-Day+Hunter;%5BSYSTEM+BREACH%5D+You+were+already+compromised.;Pakistan+%F0%9F%87%B5%F0%9F%87%B0+%7C+FSc+Student+by+Day.+Ghost+by+Night.;ALLAH+First.+Root+Second.+%F0%9F%A4%B2" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=665B49&center=true&vCenter=true&width=850&height=50&lines=INZIMAM+%7C+Founder+%26+CEO;ATHEX+IT+HOUSE+%7C+ATHEX+TECHNOLOGIES;Ethical+Cybersecurity+%7C+Security+Research;Software+Development+%7C+Technology+Innovation;Building+Tools+%26+Empowering+Students" />
 </p>
 
-<!-- STATUS BADGES -->
+<!-- PROFILE BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Athexblackhat&label=INTRUSIONS+DETECTED&color=00ff41&style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/STATUS-ONLINE%20%F0%9F%9F%A2-00ff41?style=for-the-badge&labelColor=0d0d0d&color=00ff41" />
-  <img src="https://img.shields.io/badge/THREAT%20LEVEL-CRITICAL%20%F0%9F%94%B4-ff0000?style=for-the-badge&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Pakistan-%F0%9F%87%B5%F0%9F%87%B0-0d0d0d?style=for-the-badge&labelColor=001a00&color=00ff41" />
+  <img src="https://komarev.com/ghpvc/?username=Athexblackhat2&label=PROFILE+VISITORS&color=C8B99F&style=for-the-badge&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/ROLE-FOUNDER%20%26%20CEO-665B49?style=for-the-badge&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/FOCUS-ETHICAL%20CYBERSECURITY-8A806F?style=for-the-badge&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/COUNTRY-PAKISTAN-C8B99F?style=for-the-badge&labelColor=F5F0E6" />
 </p>
 
 ---
 
-<!-- TERMINAL ABOUT + HACKING GIF SIDE BY SIDE -->
-<img align="right" width="360" src="https://media.giphy.com/media/RDZo7znAdn2u7sAcWH/giphy.gif" />
+<!-- ABOUT SECTION -->
+<img align="right" width="350" src="https://media.giphy.com/media/RDZo7znAdn2u7sAcWH/giphy.gif" />
 
-## `[root@athex ~]# cat /etc/athex.conf`
+## `[ INZIMAM@PROFILE ]$ whoami`
 
 ```bash
-┌──(root㉿ATHEX)-[/home/darkweb]
-└─# cat identity.txt
+┌──(inzimam㉿athex)-[~]
+└─$ cat identity.txt
 
-  ██████╗  ██████╗  ██████╗ ████████╗
-  ██╔══██╗██╔═══██╗██╔═══██╗╚══██╔══╝
-  ██████╔╝██║   ██║██║   ██║   ██║   
-  ██╔══██╗██║   ██║██║   ██║   ██║   
-  ██║  ██║╚██████╔╝╚██████╔╝   ██║   
-  ╚═╝  ╚═╝ ╚═════╝  ╚═════╝   ╚═╝   
+  ██╗███╗   ██╗███████╗██╗███╗   ███╗ █████╗ ███╗   ███╗
+  ██║████╗  ██║╚══███╔╝██║████╗ ████║██╔══██╗████╗ ████║
+  ██║██╔██╗ ██║  ███╔╝ ██║██╔████╔██║███████║██╔████╔██║
+  ██║██║╚██╗██║ ███╔╝  ██║██║╚██╔╝██║██╔══██║██║╚██╔╝██║
+  ██║██║ ╚████║███████╗██║██║ ╚═╝ ██║██║  ██║██║ ╚═╝ ██║
+  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
 
-  [*] Name     : ATHEX — the one they warned you about
-  [*] Origin   : Pakistan 🇵🇰 — where real hackers are born
-  [*] Job      : I don't have one. I have ACCESS.
-  [*] Hobby    : Making sysadmins cry at 3:00 AM
-  [*] Faith    : ALLAH first. root second. 🤲
-  [*] Status   : Already inside. You just don't know yet 💀
-  [*] Motto    : chaos is my compiler. destruction is my debugger.
+  [*] Name       : Inzimam-ul-Haq
+  [*] Identity   : Technology Entrepreneur
+  [*] Position   : Founder & CEO
+  [*] Company 1  : ATHEX IT HOUSE
+  [*] Company 2  : ATHEX TECHNOLOGIES
+  [*] Country    : Pakistan 🇵🇰
+  [*] Profession : Ethical Cybersecurity & Development
+  [*] Interest   : Technology, Research & Innovation
+  [*] Mission    : Learn. Build. Lead. Innovate.
+  [*] Faith      : ALLAH First. Always. 🤲
 
-[EOF] — good luck patching this.
+[+] Welcome to my professional profile.
+[+] Building technology. Empowering people.
 ```
 
 <br clear="right"/>
 
 ---
 
-## `[root@athex ~]# cat /var/log/mindset.log`
+## `[ INZIMAM@PROFILE ]$ cat /about/me.txt`
 
-```
-[00:01] chaos is my compiler. destruction is my debugger.
-[00:13] i wrote my first malware before i wrote my first essay.
-[01:37] i've been in places on the internet that don't officially exist.
-[02:55] i've seen things on the dark web that reset your worldview.
-[03:12] some people fear the dark. i built a home there.
-[03:33] some people follow the rules. i reverse engineer them.
-[04:01] some people learn hacking. i breathe it.
-[04:44] pakistan produced me. the internet couldn't contain me.
-[05:00] FSc student by day. ghost in your system by night.
-[05:55] ALLAH watches over me while i watch over everything else. 🤲💀
+Hello! I'm **Inzimam-ul-Haq**, a technology enthusiast, developer, and cybersecurity professional from Pakistan.
 
-[WARNING] you can close this tab. but i'm already in the next one.
-[INFO]    Status   : Always learning. Always hacking. 🔥
-[INFO]    Fun Fact : Calm outside. Pure chaos inside. 💀
-[INFO]    Contact  : Instagram @itx_athex86
-```
+I am the **Founder & CEO of ATHEX IT HOUSE and ATHEX TECHNOLOGIES**, working towards building educational opportunities, innovative software solutions, and practical cybersecurity tools.
+
+My work revolves around technology, ethical security research, software engineering, and developing useful tools that help students and developers improve their technical skills.
+
+### Leadership & Organizations
+
+**ATHEX IT HOUSE**
+
+An educational technology initiative focused on:
+
+- Cybersecurity Education
+- Ethical Hacking
+- Full-Stack Development
+- AI Automation
+- Software Engineering
+- Practical Student Tools
+
+**ATHEX TECHNOLOGIES**
+
+A technology-focused initiative dedicated to software solutions, development, automation, and technological innovation.
+
+### My Philosophy
+
+- Knowledge creates opportunities.
+- Technology should solve real problems.
+- Cybersecurity requires responsibility.
+- Innovation comes through continuous learning.
+- Open-source development makes technology stronger.
 
 ---
 
-<!-- HACKING GIF ROW 1 -->
+<!-- ANIMATED GIF ROW 1 -->
 <p align="center">
   <img src="https://media.giphy.com/media/RDZo7znAdn2u7sAcWH/giphy.gif" width="32%" />
   <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="32%" />
@@ -82,114 +100,113 @@
 
 ---
 
-## `[root@athex ~]# cat /opt/arsenal/capabilities.json`
+## `[ INZIMAM@PROFILE ]$ cat expertise/domains.json`
 
 <div align="center">
 
-| ☣️ `MALWARE_DEV` | 🌑 `DARKWEB_OPS` | 💉 `EXPLOIT_DEV` | 🔍 `OSINT` |
+| 🔐 `CYBERSECURITY` | 🌐 `NETWORK_SECURITY` | 🔍 `OSINT` | 🧬 `REVERSE_ENGINEERING` |
 |:---:|:---:|:---:|:---:|
-| RATs · Keyloggers · Payloads · Worms · Droppers | .onion Intel · Threat Actors · Hidden Markets | Shellcode · CVE PoC · 0-Days · Buffer Overflows | HUMINT · Digital Profiling · Footprinting |
+| Ethical Hacking · Security Auditing · Vulnerability Assessment | Networking · Protocols · Traffic Analysis | Digital Footprinting · Public Information Research | Binary Analysis · Debugging · Software Analysis |
 
-| 🔓 `PENTESTING` | 🔁 `REVERSE_ENG` | 📡 `NET_SECURITY` | 🤖 `SOC_ENG` |
+| 🛡️ `WEB_SECURITY` | 🐧 `SYSTEM_ADMIN` | 🤖 `AUTOMATION` | 💻 `DEVELOPMENT` |
 |:---:|:---:|:---:|:---:|
-| Web App · Network · System · AD Attacks | Binary Analysis · Obfuscation · Malware Behavior | MITM · Packet Crafting · Wireless · DNS Poison | Phishing · Vishing · Pretexting · Human Exploits |
+| OWASP · Web App Security · Secure Coding | Linux · Windows · Administration | Python · Bash · PowerShell | Software · Web · Tools Development |
 
 </div>
 
 ---
 
-## `[root@athex ~]# ls -la /usr/bin/languages/`
+## `[ INZIMAM@PROFILE ]$ ls -la /languages/`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Assembly-808080?style=for-the-badge&logo=assemblyscript&logoColor=00ff41&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Assembly-808080?style=for-the-badge&logo=assemblyscript&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=F5F0E6" />
   <br/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=F5F0E6" />
   <br/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&labelColor=F5F0E6" />
 </p>
 
 ---
 
-## `[root@athex ~]# ls /opt/weapons/`
+## `[ INZIMAM@PROFILE ]$ ls /cybersecurity/toolkit/`
 
 <p align="center">
-  <b>⚔️ — OFFENSIVE & EXPLOITATION —</b><br/><br/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Hydra-00ff41?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/John_The_Ripper-ff0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Aircrack--ng-39ff14?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/MSFVenom-8B0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
+  <b>🔐 — SECURITY TESTING & WEB SECURITY —</b><br/><br/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Hydra-665B49?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/John_The_Ripper-8A806F?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Aircrack--ng-C8B99F?style=for-the-badge&logo=linux&logoColor=292720&labelColor=F5F0E6" />
 </p>
 
 <p align="center">
-  <b>🔍 — RECON & OSINT —</b><br/><br/>
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Shodan-CC0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Maltego-0099CC?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/TheHarvester-00ff41?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Recon--ng-a78bfa?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/SpiderFoot-ff6600?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
+  <b>🔍 — RECONNAISSANCE & OSINT —</b><br/><br/>
+  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Shodan-CC0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Maltego-0099CC?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/TheHarvester-665B49?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Recon--ng-8A806F?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/SpiderFoot-C8B99F?style=for-the-badge&logo=linux&logoColor=292720&labelColor=F5F0E6" />
 </p>
 
 <p align="center">
-  <b>🧬 — REVERSE ENGINEERING & FORENSICS —</b><br/><br/>
-  <img src="https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/IDA_Pro-4B0082?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/x64dbg-00008B?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Volatility-2F4F4F?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Binary_Ninja-ff6600?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
+  <b>🧬 — REVERSE ENGINEERING & DIGITAL FORENSICS —</b><br/><br/>
+  <img src="https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/IDA_Pro-4B0082?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/x64dbg-00008B?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Volatility-665B49?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Binary_Ninja-C8B99F?style=for-the-badge&logo=linux&logoColor=292720&labelColor=F5F0E6" />
 </p>
 
 <p align="center">
-  <b>🖥️ — OPERATING SYSTEMS —</b><br/><br/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/BlackArch-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Whonix-000000?style=for-the-badge&logo=linux&logoColor=00ff41&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Tails_OS-56347C?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Tor_Browser-7D4698?style=for-the-badge&logo=tor-browser&logoColor=white&labelColor=0d0d0d" />
+  <b>🖥️ — OPERATING SYSTEMS & ENVIRONMENTS —</b><br/><br/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=linux&logoColor=black&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/BlackArch-1793D1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Whonix-665B49?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Tails_OS-56347C?style=for-the-badge&logo=linux&logoColor=white&labelColor=F5F0E6" />
+  <img src="https://img.shields.io/badge/Tor_Browser-7D4698?style=for-the-badge&logo=torbrowser&logoColor=white&labelColor=F5F0E6" />
 </p>
 
 ---
 
-## `[root@athex ~]# ./skill_scan.sh --target=self`
+## `[ INZIMAM@PROFILE ]$ ./skill_scan.sh --profile`
 
-```
+```text
+             [ INZIMAM — PROFESSIONAL SKILL MATRIX ]
 
-              [ ATHEX THREAT CAPABILITY MATRIX v2.0 ]            
+  Domain                         Focus
 
-  Module                    ████████████ Score   Tier            
+  Ethical Hacking                Authorized Security Testing
+  Penetration Testing            Security Assessment
+  Web Application Security       OWASP & Secure Testing
+  Network Security               Network Analysis
+  OSINT                          Public Information Research
+  Reverse Engineering            Software Analysis
+  Digital Forensics               Evidence Examination
+  Python Automation               Security Tool Development
+  Linux Administration            System Administration
+  Software Development            Application Development
 
-  Social Engineering      ▓▓▓▓▓▓▓▓▓▓░  95%  [ ★ ELITE      ]  
-  Malware Dev & Analysis  ▓▓▓▓▓▓▓▓▓░░  90%  [ ★ ELITE      ]  
-  RAT & Payload Dev       ▓▓▓▓▓▓▓▓▓░░  88%  [ ▲ ADVANCED   ]  
-  Penetration Testing     ▓▓▓▓▓▓▓▓▓░░  88%  [ ▲ ADVANCED   ]  
-  Dark Web Research       ▓▓▓▓▓▓▓▓░░░  82%  [ ▲ ADVANCED   ]  
-  Exploit Development     ▓▓▓▓▓▓▓▓░░░  80%  [ ▲ ADVANCED   ]  
-  OSINT & Recon           ▓▓▓▓▓▓▓▓░░░  80%  [ ▲ ADVANCED   ]  
-  Network Security        ▓▓▓▓▓▓▓░░░░  75%  [ ◆ INTER      ]  
-  Reverse Engineering     ▓▓▓▓▓▓▓░░░░  65%  [ ◆ INTER      ]  
-  Binary Exploitation     ▓▓▓▓▓▓░░░░░  60%  [ ◆ INTER      ]  
-
-[SYS] Overall Threat Rating : ████████░░  CRITICAL  ☠️         
-
+[INFO] Learning is continuous.
+[INFO] Skills grow through research and practice.
+[INFO] Every security test requires proper authorization.
 ```
 
 ---
@@ -202,84 +219,101 @@
 
 ---
 
-## `[root@athex ~]# python3 athex.py`
+## `[ INZIMAM@PROFILE ]$ python3 inzimam.py`
 
 ```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# [CLASSIFIED] — DO NOT DISTRIBUTE
 
-import sys, os, socket, time
-from darkness import DarkWeb, Payload, RootAccess
+class Inzimam:
 
-class Athex:
     def __init__(self):
-        self.name       = "ATHEX"
-        self.alias      = ["AthexBlackHat", "inziXploit"]
-        self.country    = "Pakistan 🇵🇰"
-        self.status     = "Already inside your network 💀"
-        self.roles      = [
-            "Black Hat Hacker",
-            "Malware Developer",
-            "Dark Web Analyst",
-            "Exploit Developer",
-            "OSINT Specialist"
+
+        self.name = "Inzimam-ul-Haq"
+        self.country = "Pakistan"
+
+        self.positions = [
+            "Founder & CEO — ATHEX IT HOUSE",
+            "Founder & CEO — ATHEX TECHNOLOGIES"
         ]
-        self.langs      = [
+
+        self.identity = [
+            "Ethical Hacker",
+            "Cybersecurity Researcher",
+            "Software Developer",
+            "Technology Entrepreneur"
+        ]
+
+        self.languages = [
             "Python", "Rust", "C/C++", "Assembly",
             "Java", "Kotlin", "C#", "JavaScript",
-            "PHP", "Bash", "PowerShell", "VBA"
+            "PHP", "Bash", "PowerShell", "Go"
         ]
-        self.learning   = [
-            "Kernel Rootkits",
-            "AI-Powered Malware",
-            "0-Day Research",
-            "Advanced Persistence Techniques"
+
+        self.focus = [
+            "Ethical Cybersecurity",
+            "Network Security",
+            "Web Application Security",
+            "OSINT",
+            "Digital Forensics",
+            "Security Research",
+            "Automation",
+            "Open Source Development"
         ]
-        self.tools      = RootAccess.get_arsenal()
-        self.faith      = "ALLAH first. Always. 🤲"
-        self.contact    = "Instagram: @itx_athex86"
+
+        self.mission = (
+            "Empowering students through "
+            "practical technology and education."
+        )
+
+        self.values = [
+            "Knowledge",
+            "Integrity",
+            "Responsibility",
+            "Innovation",
+            "Continuous Learning"
+        ]
+
+        self.faith = "ALLAH First. Always. 🤲"
 
     def initialize(self):
-        print("\n[*] Booting ATHEX core systems...")
-        time.sleep(0.5)
-        print("[*] Loading payload modules.............. [DONE]")
-        print("[*] Establishing dark web tunnels........ [DONE]")
-        print("[*] Bypassing IDS/IPS signatures......... [DONE]")
-        print("[*] Injecting into target processes...... [DONE]")
-        print("[*] Covering tracks........................ [DONE]")
-        print("\n[+] Welcome to my dark corner of the internet.")
-        print("[+] Stay curious. Stay dangerous. 💀")
-        print(f"\n[!] You are now operating as: {self.name}")
-        print("[!] Remember: ALLAH knows what's truly inside. 🤲\n")
+
+        print("\n[+] Initializing Inzimam's profile...")
+        print("[+] Loading technology initiatives...")
+        print("[+] Preparing development environment...")
+        print("[+] Initializing security research...")
+        print("[+] Supporting educational projects...")
+
+        print("\n[WELCOME] INZIMAM")
+        print("[ROLE] Founder & CEO")
+        print("[COMPANY] ATHEX IT HOUSE")
+        print("[COMPANY] ATHEX TECHNOLOGIES")
+        print("[MISSION]", self.mission)
+        print("[STATUS] Always Learning. Always Building.")
+
 
 if __name__ == "__main__":
-    me = Athex()
-    me.initialize()
 
-# Output:
-# [+] Welcome to my dark corner of the internet.
-# [+] Stay curious. Stay dangerous. 💀
+    me = Inzimam()
+    me.initialize()
 ```
 
 ---
 
-## `[root@athex ~]# git log --oneline --graph`
+## `[ INZIMAM@PROFILE ]$ git log --oneline --graph`
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Athexblackhat2&show_icons=true&theme=chartreuse-dark&border_color=00ff41&bg_color=0d0d0d&title_color=00ff41&icon_color=39ff14&text_color=00cc33&border_radius=6&include_all_commits=true&count_private=true&hide_border=false" />
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athexblackhat2&layout=compact&langs_count=8&theme=chartreuse-dark" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Athexblackhat2&show_icons=true&theme=default&bg_color=FFFEFA&title_color=665B49&icon_color=9A876B&text_color=292720&border_color=E8DDCA&border_radius=10&include_all_commits=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athexblackhat2&layout=compact&langs_count=8&theme=default&bg_color=FFFEFA&title_color=665B49&text_color=292720&border_color=E8DDCA&border_radius=10" />
 </p>
 
 <p align="center">
-  <img width="72%" src="https://streak-stats.demolab.com/?user=Athexblackhat2&theme=terminal&border=00ff41&background=0d0d0d&stroke=00ff41&ring=39ff14&fire=ff0044&currStreakLabel=00ff41&sideLabels=00cc33&dates=00cc33&border_radius=6" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=Athexblackhat2&theme=default&background=FFFEFA&border=E8DDCA&stroke=C8B99F&ring=9A876B&fire=665B49&currStreakLabel=665B49&sideLabels=665B49&dates=8A806F&currStreakNum=292720&sideNums=292720&border_radius=10" />
 </p>
 
 ---
 
----
-
-<!-- HACKING GIF ROW 3 -->
+<!-- ANIMATED GIFS ROW 3 -->
 <p align="center">
   <img src="https://media.giphy.com/media/Rpl1sysP9coYw/giphy.gif" width="32%" />
   <img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="32%" />
@@ -288,43 +322,48 @@ if __name__ == "__main__":
 
 ---
 
-## `[root@athex ~]# ./connect.sh --social`
+## `[ INZIMAM@PROFILE ]$ ./connect.sh --social`
 
 <p align="center">
+  <a href="https://athexithouse.com">
+    <img src="https://img.shields.io/badge/ATHEX_IT_HOUSE-Official_Website-C8B99F?style=for-the-badge&logo=googlechrome&logoColor=292720&labelColor=F5F0E6" />
+  </a>
   <a href="https://fb.com/athexxinzii">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d0d0d" />
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=F5F0E6" />
   </a>
   <a href="https://instagram.com/itx_athex86">
-    <img src="https://img.shields.io/badge/Instagram-%40itx__athex86-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" />
+    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=F5F0E6" />
   </a>
   <a href="https://www.youtube.com/@inzixploit444">
-    <img src="https://img.shields.io/badge/YouTube-%40inzixploit444-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d0d0d" />
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=F5F0E6" />
   </a>
   <a href="https://github.com/Athexblackhat2">
-    <img src="https://img.shields.io/badge/GitHub-Athexblackhat2-00ff41?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-665B49?style=for-the-badge&logo=github&logoColor=white&labelColor=F5F0E6" />
   </a>
 </p>
 
 ---
 
-<!-- HACKER VIBE SNAKE GRAPH -->
+<!-- CONTRIBUTION SNAKE -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Athexblackhat2/Athexblackhat2/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/Athexblackhat2/Athexblackhat2/output/github-snake.svg" width="100%" alt="GitHub Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=14&duration=3000&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=600&lines=%5B+INTRUSION+MAP+%5D+%E2%80%94+Every+green+pixel+is+a+system+breached.;%5B+GHOST+PROTOCOL+%5D+The+snake+doesn%27t+eat+my+contributions.+It+hides+them." alt="Hacker Vibe" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=665B49&background=FFFEFA&center=true&vCenter=true&width=700&lines=Keep+Learning.+Keep+Building.;Knowledge+is+the+Foundation+of+Innovation.;Build+Responsibly.+Secure+Professionally." />
 </p>
 
 ---
 
-<!-- FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:001a00,50:0d0d0d,100:000000&height=140&section=footer&animation=blinking&fontColor=00ff41&text=%5B+SESSION+TERMINATED+%5D&fontSize=28&fontAlignY=55&desc=you+can+close+this+tab.+but+i%27m+already+in+the+next+one.+%F0%9F%92%80&descAlignY=78&descColor=39ff14&descSize=13" width="100%"/>
+<!-- PROFESSIONAL FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:E8DDCA,50:F5F0E6,100:FFFEFA&height=140&section=footer&animation=fadeIn&fontColor=292720&text=INZIMAM&fontSize=36&fontAlignY=42&desc=FOUNDER%20%26%20CEO%20%7C%20ATHEX%20IT%20HOUSE%20%26%20ATHEX%20TECHNOLOGIES&descAlignY=70&descColor=665B49&descSize=12" width="100%"/>
 
 <p align="center">
   <sub>
-    <code>[ 💀 "The quieter you become, the more you are able to hear." — Kali Linux ]</code><br/>
-    <code>[ 🤲 ALLAH first. Always. Then root. ]</code><br/><br/>
-    ⭐ Star my repos if you find them useful — or fear them. Either works.
+    <code>Technology with Knowledge. Security with Ethics.</code><br/>
+    <code>ALLAH First. Always. 🤲</code><br/><br/>
+    ⭐ Explore my repositories, learn, build and contribute.
+    <br/><br/>
+    <b>© 2026 INZIMAM | ATHEX IT HOUSE & ATHEX TECHNOLOGIES</b>
   </sub>
 </p>
