@@ -1,9 +1,3 @@
-
-<!-- ========================================================= -->
-<!--                    INZIMAM | PROFILE                      -->
-<!--              FOUNDER • CEO • TECHNOLOGY                   -->
-<!-- ========================================================= -->
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,45:35312B,100:9A8566&height=5" />
@@ -14,7 +8,7 @@
 
 <br/>
 
-# INZIMAM
+# CEO INZIMAM
 
 ### Founder & CEO
 
@@ -36,7 +30,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VISITORS&color=9A8566&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=ceo-inzimam&label=PROFILE%20VISITORS&color=9A8566&style=flat-square" />
 
 <br/><br/>
 
@@ -340,18 +334,18 @@ A technology-focused initiative centered around software solutions, development,
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720&icon_color=9A8566&rank_icon=github" />
+<a href="https://github.com/ceo-inzimam">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ceo-inzimam&show_icons=true&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720&icon_color=9A8566&rank_icon=github" />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720" />
+<a href="https://github.com/ceo-inzimam">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ceo-inzimam&layout=compact&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFFEFA&ring=9A8566&fire=9A8566&currStreakLabel=665B49&sideLabels=665B49&currStreakNum=292720&sideNums=292720&dates=665B49" />
+<a href="https://github.com/ceo-inzimam">
+<img width="80%" src="https://streak-stats.demolab.com?user=ceo-inzimam&hide_border=true&background=FFFEFA&ring=9A8566&fire=9A8566&currStreakLabel=665B49&sideLabels=665B49&currStreakNum=292720&sideNums=292720&dates=665B49" />
 </a>
 
 </div>
@@ -376,11 +370,11 @@ A technology-focused initiative centered around software solutions, development,
 
 <br/><br/>
 
-<a href="https://fb.com/athexxinzii">
+<a href="https://fb.com/ceoinzimam">
 <img src="https://img.shields.io/badge/Facebook-Connect-292720?style=flat-square&logo=facebook&logoColor=white" />
 </a>
 
-<a href="https://instagram.com/itx_athex86">
+<a href="https://instagram.com/ceo.inzimam">
 <img src="https://img.shields.io/badge/Instagram-Follow-665B49?style=flat-square&logo=instagram&logoColor=white" />
 </a>
 
