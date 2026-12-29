@@ -1,54 +1,64 @@
 
 <!-- ========================================================= -->
-<!--                 INZIMAM | GITHUB PROFILE                  -->
-<!--             Founder • CEO • Technology Leader             -->
+<!--                    INZIMAM | PROFILE                      -->
+<!--              FOUNDER • CEO • TECHNOLOGY                   -->
 <!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=gradient&customColorList=0:292720,1:C8B99F,2:E8DDCA,3:665B49" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,45:35312B,100:9A8566&height=5" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=9A8566&center=true&vCenter=true&width=600&lines=FOUNDER+%26+CHIEF+EXECUTIVE+OFFICER;TECHNOLOGY+%26+SOFTWARE+DEVELOPMENT;CYBERSECURITY+%7C+AI+%7C+INNOVATION" />
 
 <br/>
 
 # INZIMAM
 
-### Founder & CEO · Technology Entrepreneur · Software Developer
+### Founder & CEO
 
-**Building technology. Developing people. Creating solutions.**
+**ATHEX IT HOUSE** &nbsp; | &nbsp; **ATHEX TECHNOLOGIES**
+
+<br/>
+
+*Technology • Engineering • Innovation • Leadership*
 
 <br/>
 
 <a href="https://athexithouse.com">
-  <img src="https://img.shields.io/badge/ATHEX%20IT%20HOUSE-Official%20Website-292720?style=flat-square&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/ATHEX%20IT%20HOUSE-Official%20Website-292720?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Profile-665B49?style=flat-square&logo=github&logoColor=white" />
-</a>
+
 <a href="mailto:athexithouse@gmail.com">
-  <img src="https://img.shields.io/badge/Business%20Inquiries-Email-C8B99F?style=flat-square&logo=gmail&logoColor=292720" />
+<img src="https://img.shields.io/badge/CONTACT-BUSINESS%20INQUIRIES-9A8566?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=665B49&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VISITORS&color=9A8566&style=flat-square" />
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9A8566,50:E8DDCA,100:292720&height=2" />
 
 </div>
 
 ---
 
-## EXECUTIVE PROFILE
+## 01 / ABOUT
 
-I am **Inzimam-ul-Haq**, a technology entrepreneur, developer, and the Founder & CEO of **ATHEX IT HOUSE** and **ATHEX TECHNOLOGIES**.
+I am **Inzimam-ul-Haq**, Founder & CEO of **ATHEX IT HOUSE** and **ATHEX TECHNOLOGIES**.
 
-My work revolves around building technology-driven initiatives, developing practical software solutions, exploring cybersecurity, and creating opportunities for people to learn and grow through technology.
+My professional interests span software engineering, cybersecurity, web development, artificial intelligence, and technology-driven innovation.
 
-I believe technology should not only solve problems but also create opportunities, improve capabilities, and make a meaningful impact.
+I focus on developing practical digital solutions, exploring modern technologies, building useful tools, and creating educational opportunities through technology.
 
-My approach combines technical curiosity, structured problem-solving, continuous learning, and a long-term vision for innovation.
+I believe meaningful innovation comes from combining technical knowledge, creative thinking, disciplined execution, and a clear long-term vision.
 
 ---
 
-## LEADERSHIP & ORGANIZATIONS
+## 02 / LEADERSHIP
 
 <table>
 <tr>
@@ -56,40 +66,40 @@ My approach combines technical curiosity, structured problem-solving, continuous
 
 ### ATHEX IT HOUSE
 
-**Founder & CEO**
+**Founder & Chief Executive Officer**
 
-A technology education and development initiative focused on practical learning and technical skill development.
+A technology education and development initiative dedicated to practical learning and technical growth.
 
-**Core areas**
+**Key Domains**
 
-- Cybersecurity Education
-- Ethical Hacking
+- Cybersecurity & Ethical Hacking
 - Full-Stack Development
 - Front-End Development
 - AI Automation
 - Software Engineering
-- Technology & Student Tools
+- Technology Education
+- Developer Tools
 
-<a href="https://athexithouse.com">Visit Official Website →</a>
+<a href="https://athexithouse.com">Explore ATHEX IT HOUSE →</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### ATHEX TECHNOLOGIES
 
-**Founder & CEO**
+**Founder & Chief Executive Officer**
 
-A technology-focused initiative with an interest in software solutions, development, automation, and innovative digital products.
+A technology-focused initiative centered around software solutions, development, automation, and digital innovation.
 
-**Core interests**
+**Key Domains**
 
 - Software Development
-- Technology Solutions
+- Application Engineering
 - AI & Automation
-- Application Development
-- Digital Innovation
-- Tools & Utilities
-- Research & Development
+- Digital Solutions
+- Technology Research
+- Tools Development
+- Product Innovation
 
 </td>
 </tr>
@@ -97,59 +107,60 @@ A technology-focused initiative with an interest in software solutions, developm
 
 ---
 
-## PROFESSIONAL FOCUS
+## 03 / TECHNICAL EXPERTISE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Cybersecurity
+### SOFTWARE ENGINEERING
 
-- Ethical Security Research
-- Web Application Security
-- Network Security
-- OSINT & Reconnaissance
-- Vulnerability Assessment
-- Digital Forensics
-- Security Tool Development
+- Programming & Logic
+- Application Development
+- Backend Development
+- Frontend Engineering
+- Database Management
+- Software Architecture
+- Automation
 
 </td>
 <td width="50%" valign="top">
 
-### Software & Engineering
+### CYBERSECURITY
 
-- Full-Stack Development
-- Front-End Engineering
-- Back-End Development
-- API Development
-- Application Architecture
-- Database Systems
-- Software Automation
+- Ethical Security Research
+- Network Security
+- Web Application Security
+- OSINT & Reconnaissance
+- Digital Forensics
+- Vulnerability Assessment
+- Security Tool Development
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Artificial Intelligence
+### WEB & CREATIVE ENGINEERING
 
-- AI-Powered Applications
-- Workflow Automation
-- AI Integration
-- Intelligent Tools
-- Developer Productivity
+- Responsive Web Development
+- Interactive Interfaces
+- Advanced Web Animations
+- 3D Web Experiences
+- GSAP Animation
+- Three.js Experiences
 
 </td>
 <td width="50%" valign="top">
 
-### Technology & Leadership
+### AI & TECHNOLOGY
 
+- AI Integration
+- AI Automation
+- Intelligent Applications
+- Workflow Development
 - Technical Education
-- Product Development
-- Project Planning
-- Problem Solving
-- Team & Initiative Building
-- Continuous Innovation
+- Research & Innovation
 
 </td>
 </tr>
@@ -157,130 +168,213 @@ A technology-focused initiative with an interest in software solutions, developm
 
 ---
 
-## TECHNOLOGY STACK
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,java,kotlin,cs,js,ts,php,go,bash,powershell" />
-</p>
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,php,laravel,mysql,mongodb,tailwind" />
-</p>
-
-### Development Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker,postman,figma,vercel" />
-</p>
-
-### Cybersecurity & Research Tools
-
-<p>
-<img src="https://img.shields.io/badge/Burp%20Suite-Research%20Tool-292720?style=flat-square" />
-<img src="https://img.shields.io/badge/Metasploit-Security%20Testing-665B49?style=flat-square" />
-<img src="https://img.shields.io/badge/Nmap-Network%20Discovery-C8B99F?style=flat-square&logoColor=292720" />
-<img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-292720?style=flat-square" />
-<img src="https://img.shields.io/badge/SQLmap-Security%20Testing-665B49?style=flat-square" />
-<img src="https://img.shields.io/badge/Ghidra-Reverse%20Engineering-C8B99F?style=flat-square" />
-<img src="https://img.shields.io/badge/Maltego-OSINT-292720?style=flat-square" />
-<img src="https://img.shields.io/badge/Shodan-Internet%20Research-665B49?style=flat-square" />
-<img src="https://img.shields.io/badge/Volatility-Digital%20Forensics-C8B99F?style=flat-square" />
-</p>
-
-*Tools and technologies listed represent areas of use, exploration, and technical interest.*
-
----
-
-## SELECTED AREAS OF WORK
+## 04 / PROGRAMMING LANGUAGES
 
 <div align="center">
 
-| Area | Focus |
-|:---|:---|
-| Cybersecurity | Security research and educational resources |
-| Software Engineering | Practical applications and digital solutions |
-| Web Development | Modern websites and full-stack applications |
-| AI Automation | Intelligent workflows and integrations |
-| Developer Tools | Utilities and productivity-focused tools |
-| Technical Education | Structured learning and practical training |
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,rust,java,kotlin,php,js,go,assembly&theme=light" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-Programming-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/C-Programming-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/C%2B%2B-Programming-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/C%23-Programming-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-Programming-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Assembly-Low--Level-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Java-Programming-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-Programming-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-Programming-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/PHP-Programming-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Go-Programming-292720?style=flat-square" />
 
 </div>
 
 ---
 
-## DEVELOPMENT PHILOSOPHY
+## 05 / WEB DEVELOPMENT ECOSYSTEM
 
-> Technology is not just about writing code. It is about understanding problems, designing meaningful solutions, and building something that creates value.
+### Frontend & Interface Engineering
 
-My professional philosophy is built around five principles:
+<div align="center">
 
-**01 — Think Strategically**
+<img src="https://skillicons.dev/icons?i=html,css,javascript&theme=light" />
 
-Understand the bigger picture before choosing a technical direction.
+<br/>
 
-**02 — Build With Purpose**
+<img src="https://img.shields.io/badge/HTML5-Markup-292720?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-Styling-665B49?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-Interactive%20Web-292720?style=flat-square&logo=javascript&logoColor=white" />
 
-Create solutions that serve a real need rather than building for appearance alone.
+</div>
 
-**03 — Learn Continuously**
+### Animation & 3D Development
 
-Technology evolves constantly. Growth requires curiosity, discipline, and adaptability.
+<div align="center">
 
-**04 — Lead Responsibly**
+<img src="https://skillicons.dev/icons?i=gsap,threejs&theme=light" />
 
-Leadership means taking responsibility, building trust, and helping others move forward.
+<br/>
 
-**05 — Create Long-Term Value**
+<img src="https://img.shields.io/badge/GSAP-Advanced%20Animations-292720?style=for-the-badge&logo=greensock&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-3D%20Web%20Experiences-665B49?style=for-the-badge&logo=threedotjs&logoColor=white" />
 
-Focus on sustainable ideas, meaningful products, and continuous improvement.
+</div>
+
+### Backend & Database
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,laravel,mysql&theme=light" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Node.js-Backend-292720?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-Backend-665B49?style=flat-square&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-PHP%20Framework-292720?style=flat-square&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-Database-665B49?style=flat-square&logo=mysql&logoColor=white" />
+
+</div>
+
+### Additional Languages & Scripting
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Bash-Scripting-292720?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-Automation-665B49?style=flat-square&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/VBA-Scripting-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/SQL-Database%20Querying-665B49?style=flat-square&logo=mysql&logoColor=white" />
+
+</div>
 
 ---
 
-## GITHUB ANALYTICS
+## 06 / CYBERSECURITY TOOLKIT
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Nmap-Network%20Discovery-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Metasploit-Security%20Testing-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/SQLmap-Security%20Testing-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Hydra-Authentication%20Testing-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/John%20the%20Ripper-Password%20Auditing-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Aircrack--ng-Wireless%20Auditing-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Maltego-OSINT-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Shodan-Internet%20Research-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Ghidra-Reverse%20Engineering-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/IDA%20Pro-Binary%20Analysis-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Volatility-Digital%20Forensics-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/SpiderFoot-OSINT-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Recon--ng-Reconnaissance-292720?style=flat-square" />
+
+</div>
+
+---
+
+## 07 / OPERATING SYSTEMS & ENVIRONMENTS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows&theme=light" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Kali%20Linux-Security%20Research-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Parrot%20OS-Security%20Research-665B49?style=flat-square" />
+<img src="https://img.shields.io/badge/Ubuntu-Linux%20Environment-292720?style=flat-square" />
+<img src="https://img.shields.io/badge/Windows-Development%20Environment-665B49?style=flat-square" />
+
+</div>
+
+---
+
+## 08 / PROFESSIONAL PRINCIPLES
+
+<table>
+<tr>
+<td align="center" width="20%">
+
+**VISION**
+
+<sub>Think long-term.</sub>
+
+</td>
+<td align="center" width="20%">
+
+**INNOVATION**
+
+<sub>Build better solutions.</sub>
+
+</td>
+<td align="center" width="20%">
+
+**DISCIPLINE**
+
+<sub>Execute with purpose.</sub>
+
+</td>
+<td align="center" width="20%">
+
+**LEADERSHIP**
+
+<sub>Build with responsibility.</sub>
+
+</td>
+<td align="center" width="20%">
+
+**GROWTH**
+
+<sub>Never stop learning.</sub>
+
+</td>
+</tr>
+</table>
+
+> "Great technology is built through vision, knowledge, consistency, and the courage to create something meaningful."
+
+---
+
+## 09 / GITHUB ACTIVITY
 
 <div align="center">
 
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720&icon_color=9B8665&rank_icon=github" alt="GitHub Statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720&icon_color=9A8566&rank_icon=github" />
 </a>
 
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720" alt="Most Used Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=FFFEFA&title_color=665B49&text_color=292720" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFFEFA&ring=9B8665&fire=9B8665&currStreakLabel=665B49&sideLabels=665B49&currStreakNum=292720&sideNums=292720&dates=665B49" alt="GitHub Contribution Streak" />
+<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFFEFA&ring=9A8566&fire=9A8566&currStreakLabel=665B49&sideLabels=665B49&currStreakNum=292720&sideNums=292720&dates=665B49" />
 </a>
 
 </div>
 
 ---
 
-## CONNECT & COLLABORATE
-
-I am interested in connecting with developers, technology professionals, researchers, entrepreneurs, and people who believe in building meaningful things.
+## 10 / LET'S CONNECT
 
 <div align="center">
 
-<a href="https://athexithouse.com">
-<img src="https://img.shields.io/badge/Website-ATHEX%20IT%20HOUSE-292720?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+**Open to meaningful connections, collaborations, and technology-driven opportunities.**
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-INZIMAM-665B49?style=for-the-badge&logo=github&logoColor=white" />
+<br/>
+
+<a href="https://athexithouse.com">
+<img src="https://img.shields.io/badge/Official%20Website-ATHEX%20IT%20HOUSE-292720?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="mailto:athexithouse@gmail.com">
-<img src="https://img.shields.io/badge/Email-Business%20Inquiries-C8B99F?style=for-the-badge&logo=gmail&logoColor=292720" />
+<img src="https://img.shields.io/badge/Email-Business%20Inquiries-9A8566?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://fb.com/athexxinzii">
 <img src="https://img.shields.io/badge/Facebook-Connect-292720?style=flat-square&logo=facebook&logoColor=white" />
@@ -291,25 +385,21 @@ I am interested in connecting with developers, technology professionals, researc
 </a>
 
 <a href="https://www.youtube.com/@inzixploit444">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-C8B99F?style=flat-square&logo=youtube&logoColor=292720" />
+<img src="https://img.shields.io/badge/YouTube-Subscribe-9A8566?style=flat-square&logo=youtube&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:292720,50:9A8566,100:E8DDCA&height=3" />
 
 ### INZIMAM
 
-**Founder & CEO — ATHEX IT HOUSE**  
-**Founder & CEO — ATHEX TECHNOLOGIES**
+**FOUNDER & CEO — ATHEX IT HOUSE**  
+**FOUNDER & CEO — ATHEX TECHNOLOGIES**
 
-*Building with vision. Leading with purpose. Innovating through technology.*
+<sub>Building with vision. Engineering with purpose. Leading through innovation.</sub>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=gradient&customColorList=0:665B49,1:E8DDCA,2:C8B99F,3:292720" />
+<br/><br/>
 
 <sub>© 2026 INZIMAM. All Rights Reserved.</sub>
 
